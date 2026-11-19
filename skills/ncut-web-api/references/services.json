@@ -155,6 +155,22 @@
       "evidence_status": "observed_login_handoff"
     },
     {
+      "id": "smartclass",
+      "aliases": [
+        "智慧课堂",
+        "课堂直播",
+        "直播录播",
+        "smartclass"
+      ],
+      "entry": "https://ncut.smartclass.cn/",
+      "origins": [
+        "https://ncut.smartclass.cn"
+      ],
+      "auth": "School CAS resumes own student session; exact-origin platform_token plus cookies. Public listing also works with frontend guest headers. Classroom list needs login.",
+      "evidence_status": "runtime_verified",
+      "login_entry": "https://sso.ncut.edu.cn/sso/login?service=https://ncut.smartclass.cn/SystemSpace/Redirect.aspx"
+    },
+    {
       "id": "weiban",
       "aliases": [
         "安全微伴",

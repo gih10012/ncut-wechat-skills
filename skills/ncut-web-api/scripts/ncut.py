@@ -240,6 +240,10 @@ def main():
     a = sq.add_parser('status'); a.add_argument('--account', required=True); a.add_argument('--all', action='store_true', help='Include prior open make-up projects')
     a = sq.add_parser('courses'); a.add_argument('--account', required=True); a.add_argument('--project', required=True)
     a = sq.add_parser('course'); a.add_argument('action', choices=['start','verify']); a.add_argument('--account', required=True); a.add_argument('--project', required=True); a.add_argument('--course', required=True)
+    q = sub.add_parser('smartclass'); q.add_argument('--account'); q.add_argument('--scope', choices=['public','mine','rooms','access','schedules','recordings','tracks'], default='public')
+    q.add_argument('--state', choices=['all','now','upcoming'], default='all'); q.add_argument('--query', default=''); q.add_argument('--page', type=int, default=1); q.add_argument('--limit', type=int, default=8)
+    q.add_argument('--date', help='Schedule day YYYY-MM-DD'); q.add_argument('--title', default='', help='Schedule course/title filter')
+    q.add_argument('--video-id', help='Recording NewID from --scope recordings'); q.add_argument('--download', choices=['VGA','Video1','Video2','Video3']); q.add_argument('--output', type=Path)
     q = sub.add_parser('classrooms'); q.add_argument('--account', required=True); q.add_argument('--date', required=True); q.add_argument('--start', required=True); q.add_argument('--end', required=True)
     q.add_argument('--campus', default='校本部'); q.add_argument('--query', default=''); q.add_argument('--limit', type=int, default=8); q.add_argument('--output')
     q = sub.add_parser('task'); tq=q.add_subparsers(dest='operation',required=True)
@@ -260,6 +264,9 @@ def main():
         a = qs.add_parser(name); a.add_argument('--account', required=True)
         if name == 'import': a.add_argument('--file', required=True)
     args = p.parse_args()
+    if args.cmd == 'smartclass':
+        from smartclass import main as smartclass_main
+        smartclass_main(args); return
     if args.cmd == 'favorite':
         from hall import favorite
         favorite(args); return
