@@ -56,7 +56,7 @@ python3 "$NCUT" task draft --account me --intent '验证羽毛球预约任务' -
 
 图书馆文献入口已记录：`https://lib.ncut.edu.cn/`的“毓秀搜索”和`https://lib.ncut.edu.cn/db/`数据库导航。2026-10-12实时目录确认知网期刊/硕博、万方学位、维普、IEEE、ACM、Elsevier、Springer、ProQuest等正式资源，数据库名称检索CLI已实测。`knowledge --query '图书馆文献'`复用[资源契约](references/capabilities/library/database-resources.md)；该能力只查询数据库目录，具体论文全文下载、校外登录和原文传递申请尚未验收，按目标数据库入口继续本人任务。全文取决于学校订购范围；校内用当前IP推荐链接，校外用详情页VPN入口。
 
-- **北工大雨课堂**：用 `yuketang lessons --account me` 查询正在上课的课堂；需续接时用 `login --service yuketang --account me`。当前已验证匿名响应和 CLI 认证提示，真实课程读回待本人登录。见[雨课堂契约](references/capabilities/yuketang/active-lessons.md)。
+- **北工大雨课堂**：用 `yuketang lessons --account me` 查询正在上课的课堂；需续接时用 `login --service yuketang --account me`。已验证本人身份和正在上课的列表，验收时列表为空。见[雨课堂契约](references/capabilities/yuketang/active-lessons.md)。
 - **课堂派**：优先复用 `~/.local/bin/ktp`，课程、作业、通知和资料的命令及独立登录步骤见[课堂派契约](references/capabilities/ketangpai/student-queries.md)。用 `knowledge --query '课堂派作业'` 检索这一能力。
 
 ## 子能力复用
