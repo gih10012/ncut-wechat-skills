@@ -20,6 +20,9 @@ def browser(action, account, service=None):
 def check(account, service):
     if not ncut.account_path(account).exists():
         return {'ok': False, 'code': 'AUTH_REQUIRED'}
+    if service == 'yuketang':
+        from yuketang import query
+        return query(account, 'identity')
     session = ncut.load_session(account)
     if service == 'hall':
         from hall import ensure_login

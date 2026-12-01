@@ -183,6 +183,34 @@
       ],
       "auth": "Independent student-number login or bound WeChat; exact-origin X-Token plus user and tenant IDs",
       "evidence_status": "runtime_verified"
+    },
+    {
+      "id": "yuketang",
+      "aliases": [
+        "雨课堂",
+        "雨课堂直播"
+      ],
+      "entry": "https://ncut.yuketang.cn/",
+      "origins": [
+        "https://ncut.yuketang.cn"
+      ],
+      "auth": "Own school/WeChat login not yet verified; public portal rendered. Official school notice documents live teaching entry after login.",
+      "evidence_status": "observed_public_portal"
+    },
+    {
+      "id": "ketangpai",
+      "aliases": [
+        "课堂派",
+        "课堂派作业",
+        "课堂派课程"
+      ],
+      "entry": "https://www.ketangpai.com/#/main",
+      "origins": [
+        "https://www.ketangpai.com",
+        "https://openapiv5.ketangpai.com"
+      ],
+      "auth": "Independent Ketangpai student login; ktp owns its separate session",
+      "evidence_status": "cli_source_verified"
     }
   ]
 }
