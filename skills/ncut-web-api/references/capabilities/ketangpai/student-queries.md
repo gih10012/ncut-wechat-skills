@@ -2,10 +2,11 @@
 id: ketangpai-student-queries
 service: ketangpai
 keywords: ["课堂派", "课堂派课程", "课堂派作业", "课堂派通知", "课堂派资料", "课堂派测验"]
-status: workflow_ready
+status: runtime_verified
 transport: cli
+runtime_verified_at: "2026-12-04"
 requests: [{"method":"POST","path":"/CourseApi/semesterList","effect":"read"},{"method":"POST","path":"/CourseApi/semesterCourseList","effect":"read"},{"method":"POST","path":"/FutureV2/CourseMeans/getCourseContent","effect":"read"}]
-note: "优先本机 ~/.local/bin/ktp，命令见契约。CLI 已安装，真实学生账号查询需要本人会话。"
+note: "优先本机 ~/.local/bin/ktp，命令见契约。本人课程列表和七天内作业已通过真实登录验收。"
 ---
 # 课堂派学生端查询
 
@@ -16,4 +17,4 @@ note: "优先本机 ~/.local/bin/ktp，命令见契约。CLI 已安装，真实�
 - 课程和学期用 `ktp courses --json` 和 `ktp semesters --json`。列表返回的课程 ID 可用于下游命令；也支持唯一课程名关键词。
 - 未来七天作业用 `ktp hw --days 7 --json`，单课作业用 `ktp hw-ls 课程ID --json`。
 - 通知中心用 `ktp notifications --unread --json`，课程资料与测试分别用 `ktp materials 课程ID --json`、`ktp exam --course 课程ID --json`。
-- 部分课程失败时返回退出码 3 并带 `errors`；状态未知单独保留。实际课程查询读到预期数据后，再将相应能力升级为 `runtime_verified`。
+- 部分课程失败时返回退出码 3 并带 `errors`；状态未知单独保留。2026-12-04 已用本人独立会话验证 `courses --json` 和 `hw --days 7 --json`，均返回真实学期和对应列表。通知、资料与测验是上游已实现的命令，本次经本人会话验收的范围为课程和作业。
