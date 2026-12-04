@@ -1,7 +1,7 @@
 ---
 id: personal-grades
 service: jwxtbk
-keywords: ["成绩", "查分", "课程分数", "学期成绩", "平时分", "期末分"]
+keywords: ["本科教学系统", "本科生教学管理系统", "成绩", "查分", "课程分数", "学期成绩", "平时分", "期末分"]
 status: runtime_verified
 transport: http
 runtime_verified_at: "2026-09-16T21:43:36+08:00"

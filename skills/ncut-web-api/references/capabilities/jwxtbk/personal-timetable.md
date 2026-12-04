@@ -1,7 +1,7 @@
 ---
 id: personal-timetable
 service: jwxtbk
-keywords: ["课表", "课程安排", "今天上课", "明天上课", "上什么课", "当前学期", "本周课"]
+keywords: ["本科教学系统", "本科生教学管理系统", "课表", "课程安排", "今天上课", "明天上课", "上什么课", "当前学期", "本周课"]
 status: runtime_verified
 evidence: "Authenticated jsxsd/xskb/xskb_list.do controls -> framework/mainV_index_loadkb_10009.jsp; parsed 24 schedule entries and 1 untimed course"
 runtime_verified_at: "2026-09-14T12:06:40+08:00"

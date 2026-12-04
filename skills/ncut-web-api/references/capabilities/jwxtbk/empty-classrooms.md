@@ -1,7 +1,7 @@
 ---
 id: empty-classrooms
 service: jwxtbk
-keywords: ["空教室", "空闲教室", "自习教室", "查教室"]
+keywords: ["本科教学系统", "本科生教学管理系统", "空教室", "空闲教室", "自习教室", "查教室"]
 status: runtime_verified
 transport: http
 command: ["classrooms", "--account", "me", "--date", "YYYY-MM-DD", "--start", "HH:MM", "--end", "HH:MM"]

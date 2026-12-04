@@ -59,6 +59,10 @@ python3 "$NCUT" task draft --account me --intent '验证羽毛球预约任务' -
 - **北工大雨课堂**：用 `yuketang lessons --account me` 查询正在上课的课堂；需续接时用 `login --service yuketang --account me`。已验证本人身份和正在上课的列表，验收时列表为空。见[雨课堂契约](references/capabilities/yuketang/active-lessons.md)。
 - **课堂派**：优先复用 `~/.local/bin/ktp`，课程、作业、通知和资料的命令及独立登录步骤见[课堂派契约](references/capabilities/ketangpai/student-queries.md)。用 `knowledge --query '课堂派作业'` 检索这一能力。
 
+- **本科教学系统**：本科教务已有课表、成绩和空教室查询。用 `knowledge --query '本科教学系统'` 找对应命令。
+- **网络教学平台（多模式教学网）**：由[个人桌面](references/capabilities/iclass/desktop.md)进入本人课程，再打开[课程作业](references/capabilities/iclass/homework.md)。
+- **本科生综合素质培养管理平台**：学校企业号中的独立应用，见[综合素质平台入口](references/capabilities/student-development/quality-platform.md)。
+
 ## 子能力复用
 智慧课堂录像检索、VGA 课件 PDF 与本地语音转写见[录像处理契约](references/capabilities/smartclass/recording-media.md)。
 
